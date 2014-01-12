@@ -13,3 +13,9 @@ After installing maven, make sure you can run it on the commandline.
 ### Android SDK
 Download the Android SDK:
 http://developer.android.com/sdk/index.html
+
+In the Android SDK Manager, download the following stuff.
+* Android SDK Tools
+* Android SDK Platform-tools
+* Android SDK Build-tools
+* And versions of Android you want to support.
