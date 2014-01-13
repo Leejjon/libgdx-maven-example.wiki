@@ -18,4 +18,4 @@ In the Android SDK Manager, download the following stuff.
 * Android SDK Tools
 * Android SDK Platform-tools
 * Android SDK Build-tools
-* And versions of Android you want to support.
+* And versions of Android you want to support the minimum version is Android Froyo (2.2).
