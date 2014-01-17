@@ -7,8 +7,8 @@ http://developer.android.com/tools/sdk/eclipse-adt.html
 * Install the GWT plugin and optionally Google App Engine
 https://developers.google.com/eclipse/docs/getting_started
 
-* Install the M2e plugin and M2e Android plugin from the Eclipse marketplace*
+* Install the M2e plugin and M2e Android plugin from the Eclipse marketplace
 In Eclipse, click on Help > Eclipse Marketplace and search for it.
 
-* Setting the correct maven installation*
+* Setting the correct maven installation
 In Eclipse, go to Window > Preferences > Maven > Installations, and click on the Add button if you already had maven installed to select that installation.
