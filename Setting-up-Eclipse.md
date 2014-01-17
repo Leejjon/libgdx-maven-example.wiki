@@ -12,3 +12,7 @@ In Eclipse, click on Help > Eclipse Marketplace and search for it.
 
 * Setting the correct maven installation
 In Eclipse, go to Window > Preferences > Maven > Installations, and click on the Add button if you already had maven installed to select that installation.
+
+* Import the projects into Eclipse by clicking File > Import > Existing Maven Projects.
+
+* 
